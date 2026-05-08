@@ -2,7 +2,7 @@ import JSZip from 'jszip'
 import extractRecords from './recordExtractor'
 import normalize  from './parser'
 import normalizeDay  from './parser'
-
+// adding comment for develop
 const parser = new DOMParser()
 
 export default async function parseHealthFile(file){ // refactor function
